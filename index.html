@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JPM CYBER ANIME</title>
+  <script src="https://cdn.tailwindcss.com"></script>  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: black;
+      font-family: sans-serif;
+    }
+
+    /* CYBER NEON BACKGROUND */
+    .anime-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background: linear-gradient(-45deg, #ff00ff, #00ffff, #ff0099, #00ffcc);
+      background-size: 600% 600%;
+      animation: neonMove 3s linear infinite;
+      filter: brightness(1.5) saturate(1.5);
+    }
+
+    @keyframes neonMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* CYBER GRID EFFECT */
+    .grid-bg::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(rgba(0,255,255,0.1) 1px, transparent 1px),
+                  linear-gradient(90deg, rgba(0,255,255,0.1) 1px, transparent 1px);
+      background-size: 40px 40px;
+      animation: gridMove 10s linear infinite;
+      z-index: -1;
